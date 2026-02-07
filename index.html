@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chutku Valentine Surprise 💖</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      text-align: center;
+      padding: 20px;
+    }
+    h1 { color: #b30059; }
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      max-width: 400px;
+      margin: auto;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 10px;
+      background: #ff3366;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #cc0052;
+    }
+    img {
+      width: 200px;
+      border-radius: 15px;
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>💝 Chutku ke liye Valentine Surprise 💝</h1>
+
+  <div class="card">
+    <img src="chutku.png" alt="Chutku Special Image">
+
+    <p id="message">
+      Chutku, tumhare liye ek chhota sa surprise! 💕  
+      Button dabao aur dekho magic ✨
+    </p>
+
+    <button onclick="showLove()">Click Me ❤️</button>
+  </div>
+
+  <script>
+    let count = 0;
+    const messages = [
+      "Chutku, tum meri sabse pyaari dost ho 💖",
+      "Tumhari smile meri tension gayab kar deti hai 😊",
+      "Valentine week ho ya normal din, tum hamesha special ho 🌹",
+      "Lucky hoon main jo tum jaisi dost mili 💫",
+      "Happy Valentine Week Chutku! Love you dost wali style ❤️🤗"
+    ];
+
+    function showLove() {
+      document.getElementById("message").innerText = messages[count];
+      count++;
+      if (count >= messages.length) {
+        count = 0;
+      }
+    }
+  </script>
+
+</body>
+</html>
+
